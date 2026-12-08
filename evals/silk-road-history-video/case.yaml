@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: silk-road-history-video
+expected_outcome: |
+  A rendered 1920x1080 MP4 of roughly 6-10 minutes with narration, captions and varied animated scenes (maps of trade routes, timeline, characters), plus a thumbnail and a YouTube description with chapter timestamps.

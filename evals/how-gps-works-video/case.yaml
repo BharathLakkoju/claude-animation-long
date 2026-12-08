@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: how-gps-works-video
+expected_outcome: |
+  A rendered 1920x1080 MP4 of roughly 4-8 minutes with narration explaining GPS accurately, a science/tech visual style that mixes 2D diagrams with some 3D scenes (globe/orbit), plus thumbnail and YouTube metadata.
