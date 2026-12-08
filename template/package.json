@@ -1,0 +1,31 @@
+{
+  "name": "longform-animated-video-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "plan": "node scripts/plan.mjs",
+    "voice": "node scripts/voiceover.mjs",
+    "stills": "node scripts/render.mjs stills",
+    "render": "node scripts/render.mjs all",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@fontsource/bebas-neue": "5.3.1",
+    "@fontsource/inter": "5.3.1",
+    "@fontsource/playfair-display": "5.3.1",
+    "@react-three/fiber": "8.18.0",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "d3-geo": "3.1.1",
+    "msedge-tts": "2.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.549",
+    "three": "0.169.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

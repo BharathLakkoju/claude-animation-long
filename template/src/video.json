@@ -1,0 +1,474 @@
+{
+  "title": "How Rome Conquered the Mediterranean",
+  "style": {
+    "palette": "parchment",
+    "captions": true
+  },
+  "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": "+12%"
+  },
+  "thumbnail": {
+    "text": "How Rome Took Everything",
+    "sub": "753 BC – 146 BC",
+    "sceneId": "c1s2"
+  },
+  "youtube": {
+    "title": "How Rome Conquered the Mediterranean (Animated)",
+    "description": "A small town on seven hills became the master of the Mediterranean. Here is how.",
+    "tags": [
+      "rome",
+      "roman republic",
+      "history",
+      "animated history"
+    ],
+    "sources": [
+      "Mary Beard, SPQR (2015)",
+      "Polybius, The Histories"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "c0",
+      "title": "Intro",
+      "scenes": [
+        {
+          "id": "c0s1",
+          "narration": "Around the year 753 BC, Rome was a cluster of huts on seven hills. Six hundred years later, it ruled the entire Mediterranean.",
+          "visual": {
+            "type": "title",
+            "kicker": "Animated History",
+            "title": "How Rome Conquered the Mediterranean",
+            "subtitle": "From huts on seven hills to an empire"
+          }
+        },
+        {
+          "id": "c0s2",
+          "narration": "So how did one small city beat kingdoms, empires, and a general who crossed the Alps with elephants?",
+          "visual": {
+            "type": "kinetic",
+            "text": "One small city beat kingdoms, empires and Hannibal",
+            "highlight": [
+              "small",
+              "Hannibal"
+            ]
+          },
+          "punch": [
+            "elephants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": "A City of Seven Hills",
+      "scenes": [
+        {
+          "id": "c1s1",
+          "visual": {
+            "type": "chapter",
+            "number": 1,
+            "title": "A City of Seven Hills"
+          },
+          "duration": 2
+        },
+        {
+          "id": "c1s2",
+          "narration": "Rome sat in central Italy, on the Tiber river, about twenty kilometres from the sea. Around it lived Latins, Etruscans to the north, and Greek colonies to the south.",
+          "visual": {
+            "type": "map",
+            "title": "Italy, c. 500 BC",
+            "center": [
+              12.5,
+              42
+            ],
+            "zoom": 5,
+            "moveTo": {
+              "center": [
+                12.5,
+                41.9
+              ],
+              "zoom": 9,
+              "cue": "Tiber"
+            },
+            "markers": [
+              {
+                "label": "Rome",
+                "lon": 12.5,
+                "lat": 41.9,
+                "cue": "Rome"
+              }
+            ],
+            "regions": [
+              {
+                "label": "Etruscans",
+                "points": [
+                  [
+                    10.2,
+                    43.8
+                  ],
+                  [
+                    12.6,
+                    43.4
+                  ],
+                  [
+                    12.4,
+                    42.1
+                  ],
+                  [
+                    11.2,
+                    42.3
+                  ],
+                  [
+                    10.5,
+                    43
+                  ]
+                ],
+                "cue": "Etruscans"
+              },
+              {
+                "label": "Greek colonies",
+                "points": [
+                  [
+                    15.6,
+                    40.6
+                  ],
+                  [
+                    17.2,
+                    40.4
+                  ],
+                  [
+                    16.6,
+                    38.9
+                  ],
+                  [
+                    15.6,
+                    38
+                  ],
+                  [
+                    15,
+                    39.4
+                  ]
+                ],
+                "color": "accent2",
+                "cue": "Greek"
+              }
+            ],
+            "labels": [
+              {
+                "text": "Tyrrhenian Sea",
+                "lon": 11,
+                "lat": 40.6,
+                "cue": "sea"
+              }
+            ]
+          }
+        },
+        {
+          "id": "c1s3",
+          "narration": "Rome's secret weapon was not its army at first. It was a habit: beaten enemies were turned into allies who owed Rome soldiers.",
+          "visual": {
+            "type": "diagram",
+            "title": "The Roman Alliance Machine",
+            "layout": "row",
+            "nodes": [
+              {
+                "id": "a",
+                "label": "Defeat a neighbour",
+                "icon": "⚔️",
+                "cue": "beaten"
+              },
+              {
+                "id": "b",
+                "label": "Make them allies",
+                "icon": "🤝",
+                "cue": "allies"
+              },
+              {
+                "id": "c",
+                "label": "Allies send soldiers",
+                "icon": "🛡️",
+                "cue": "soldiers"
+              }
+            ],
+            "edges": [
+              {
+                "from": "a",
+                "to": "b"
+              },
+              {
+                "from": "b",
+                "to": "c"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "The Punic Wars",
+      "scenes": [
+        {
+          "id": "c2s1",
+          "visual": {
+            "type": "chapter",
+            "number": 2,
+            "title": "The Punic Wars",
+            "subtitle": "264 – 146 BC"
+          },
+          "duration": 2
+        },
+        {
+          "id": "c2s2",
+          "narration": "Three wars against Carthage decided who would rule the sea. The first began in 264 BC, the second brought Hannibal to Italy in 218, and the third ended with Carthage destroyed in 146.",
+          "visual": {
+            "type": "timeline",
+            "title": "Rome vs Carthage",
+            "events": [
+              {
+                "year": "264 BC",
+                "label": "First Punic War",
+                "cue": "264"
+              },
+              {
+                "year": "218 BC",
+                "label": "Hannibal crosses the Alps",
+                "icon": "🐘",
+                "cue": "218"
+              },
+              {
+                "year": "146 BC",
+                "label": "Carthage destroyed",
+                "icon": "🔥",
+                "cue": "146"
+              }
+            ]
+          }
+        },
+        {
+          "id": "c2s3",
+          "narration": "Hannibal marched from Spain, over the Alps, and into Italy, winning battle after battle.",
+          "visual": {
+            "type": "map",
+            "title": "Hannibal's March, 218 BC",
+            "center": [
+              6,
+              41
+            ],
+            "zoom": 3.6,
+            "markers": [
+              {
+                "label": "New Carthage",
+                "lon": -0.98,
+                "lat": 37.6,
+                "cue": "Spain"
+              },
+              {
+                "label": "Cannae",
+                "lon": 16.13,
+                "lat": 41.3,
+                "icon": "⚔️",
+                "cue": "battle"
+              }
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -0.98,
+                  37.6
+                ],
+                "to": [
+                  7,
+                  45.2
+                ],
+                "cue": "Spain",
+                "label": "Over the Alps"
+              },
+              {
+                "from": [
+                  7,
+                  45.2
+                ],
+                "to": [
+                  16.13,
+                  41.3
+                ],
+                "cue": "Italy"
+              }
+            ]
+          }
+        },
+        {
+          "id": "c2s4",
+          "narration": "At Cannae in 216 BC, Rome lost around fifty thousand men in a single afternoon.",
+          "visual": {
+            "type": "stat",
+            "value": 50000,
+            "prefix": "~",
+            "label": "Romans killed at Cannae",
+            "context": "In one afternoon, 216 BC",
+            "cue": "fifty"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why Rome Won",
+      "scenes": [
+        {
+          "id": "c3s1",
+          "narration": "Rome won anyway, because it could replace its losses. Carthage relied on paid soldiers; Rome had millions of citizens and allies to call on.",
+          "visual": {
+            "type": "comparison",
+            "title": "Manpower",
+            "left": {
+              "title": "Rome",
+              "icon": "🏛️",
+              "points": [
+                "Citizen soldiers",
+                "Loyal Italian allies",
+                "Could lose and rebuild"
+              ],
+              "cue": "Rome"
+            },
+            "right": {
+              "title": "Carthage",
+              "icon": "⛵",
+              "color": "accent2",
+              "points": [
+                "Paid mercenaries",
+                "Rich, but few citizens",
+                "Could not replace losses"
+              ],
+              "cue": "Carthage"
+            }
+          }
+        },
+        {
+          "id": "c3s2",
+          "narration": "Rome's estimated military manpower grew enormously as its alliances spread.",
+          "visual": {
+            "type": "chart",
+            "kind": "bar",
+            "title": "Men available for service (est.)",
+            "labels": [
+              "350 BC",
+              "300 BC",
+              "225 BC"
+            ],
+            "values": [
+              100000,
+              450000,
+              770000
+            ],
+            "highlight": 2,
+            "source": "Polybius 2.24 (225 BC figure)"
+          }
+        },
+        {
+          "id": "c3s3",
+          "narration": "As the historian Polybius put it, the whole world fell under Roman rule in less than fifty three years.",
+          "visual": {
+            "type": "quote",
+            "quote": "The whole world fell under Roman rule in less than fifty three years.",
+            "author": "Polybius",
+            "role": "The Histories"
+          }
+        },
+        {
+          "id": "c3s4",
+          "narration": "Three lessons explain it all.",
+          "visual": {
+            "type": "list",
+            "title": "Why Rome Won",
+            "items": [
+              {
+                "icon": "🤝",
+                "text": "Turn enemies into allies"
+              },
+              {
+                "icon": "♻️",
+                "text": "Absorb losses and keep going"
+              },
+              {
+                "icon": "🛣️",
+                "text": "Build roads, colonies and law"
+              }
+            ]
+          }
+        },
+        {
+          "id": "c3s5",
+          "narration": "And the Mediterranean became, as Romans called it, our sea.",
+          "visual": {
+            "type": "map",
+            "title": "Mare Nostrum",
+            "center": [
+              15,
+              38
+            ],
+            "zoom": 2.6,
+            "moveTo": {
+              "center": [
+                14,
+                39
+              ],
+              "zoom": 3.2
+            },
+            "highlight": [
+              {
+                "countries": [
+                  "Italy"
+                ],
+                "color": "accent",
+                "label": "Rome"
+              }
+            ],
+            "arrows": [
+              {
+                "from": [
+                  12.5,
+                  41.9
+                ],
+                "to": [
+                  10.3,
+                  36.85
+                ],
+                "icon": "⛵",
+                "cue": "Mediterranean"
+              },
+              {
+                "from": [
+                  12.5,
+                  41.9
+                ],
+                "to": [
+                  23.7,
+                  37.9
+                ],
+                "icon": "⛵",
+                "cue": "our sea"
+              }
+            ],
+            "markers": [
+              {
+                "label": "Rome",
+                "lon": 12.5,
+                "lat": 41.9
+              },
+              {
+                "label": "Carthage",
+                "lon": 10.3,
+                "lat": 36.85,
+                "color": "accent2"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "_note": "Sample using only built-in layouts. A real video also adds per-video custom scenes in src/custom (e.g. an accurate legionary, a trireme) — see references/elements.md."
+}
